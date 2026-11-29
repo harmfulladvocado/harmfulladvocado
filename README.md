@@ -2,7 +2,7 @@
 
 <div align="center">
   <a href="https://discord.com/users/1022221569340227594"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
-  <a href="https://harmfulladvocado.me"><img src="https://img.shields.io/badge/harmfulladvocado.me-2E8B57?style=for-the-badge&logo=firefox&logoColor=white" /></a>
+  <a href="https://harmfulladvocado.github.io/Website/"><img src="https://img.shields.io/badge/My Website-2E8B57?style=for-the-badge&logo=firefox&logoColor=white" /></a>
 </div>
 
 <h2 align="center">About Me</h2>
